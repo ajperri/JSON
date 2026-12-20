@@ -1194,26 +1194,28 @@
     },
     {
         "id": 99,
-        "name": "Thanks-gay-ving",
-        "json_name": "carnivalenights",
-        "date_created": "10-9-2026",
-        "color": "orange",
+        "name": "Caring Bout Karen",
+        "json_name": "karenbday",
+        "date_created": "12-15-2026",
+        "color": "Blue",
         "type": "jeopardy",
         "status": "G",
-        "rating": 5,
+        "rating": 3,
         "rating_type": "dirty",
         "tags": []
     },
     {
         "id": 100,
-        "name": "Volleyball Brunch",
-        "json_name": "volleyballbrunch",
-        "date_created": "10-16-2026",
-        "color": "green",
-        "type": "jeopardy",
+        "name": "The Chaotic Top Herself",
+        "json_name": "karensbday",
+        "date_created": "12-19-2022",
+        "color": "pink",
+        "type": "scatter",
         "status": "G",
         "rating": 5,
         "rating_type": "dirty",
-        "tags": []
-    }
+        "tags": [
+            "Gay"
+        ]
+    },
 ]
